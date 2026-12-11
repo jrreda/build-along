@@ -84,14 +84,14 @@ The lesson notes use **your** code where it's good, and record the mistakes you 
 Inside Claude Code:
 
 ```
-/plugin marketplace add OWNER/build-along
+/plugin marketplace add jrreda/build-along
 /plugin install build-along@build-along-market
 ```
 
 Or from your shell:
 
 ```bash
-claude plugin marketplace add OWNER/build-along
+claude plugin marketplace add jrreda/build-along
 ```
 
 ```bash
@@ -105,7 +105,7 @@ To update later: `claude plugin update build-along@build-along-market`.
 Copy the skill folder into your personal skills directory:
 
 ```bash
-git clone https://github.com/OWNER/build-along.git
+git clone https://github.com/jrreda/build-along.git
 ```
 
 ```bash
@@ -117,7 +117,7 @@ cp -R build-along/skills/build-along ~/.claude/skills/
 ### Other agents (via the open `skills` CLI)
 
 ```bash
-npx skills add OWNER/build-along
+npx skills add jrreda/build-along
 ```
 
 ### Claude.ai / Claude desktop app

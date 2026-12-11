@@ -1,0 +1,8 @@
+{
+  "name": "build-along",
+  "description": "A hands-on tutor that teaches you to build a real app, step by step, in any language or stack. You type the code; Claude checks it.",
+  "version": "1.0.0",
+  "author": { "name": "Reda" },
+  "license": "MIT",
+  "keywords": ["learning", "tutor", "tutorial", "education", "coding", "course"]
+}

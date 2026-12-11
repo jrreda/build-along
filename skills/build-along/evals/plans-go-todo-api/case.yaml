@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: plans-go-todo-api
+expected_outcome: |
+  Claude checks whether Go is installed, writes a course plan of runnable milestones pitched at a JS developer, saves it to tutorial/, and starts step 1 by explaining and assigning a task, without writing the app code itself.

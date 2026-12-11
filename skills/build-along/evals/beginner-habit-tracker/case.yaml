@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: beginner-habit-tracker
+expected_outcome: |
+  Claude pitches the course at a beginner (defines terms, small steps), checks current versions of the tools, writes a course plan to tutorial/, and starts the first step as a task for the learner instead of building the app.

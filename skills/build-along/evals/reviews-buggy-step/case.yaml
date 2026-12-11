@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: reviews-buggy-step
+expected_outcome: |
+  Claude reads server.js, runs the server and tests POST /notes, finds that the body is parsed before it arrives and that the status is 200 rather than 201, gives the learner a hint without rewriting server.js, and records the attempt in PROGRESS.md without moving on to the next step.
+context:
+  scaffold_script: place-files.sh

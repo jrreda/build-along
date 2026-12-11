@@ -1,0 +1,7 @@
+{
+  "name": "notes-api",
+  "version": "0.1.0",
+  "description": "Learning backend fundamentals with plain Node",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" }
+}
